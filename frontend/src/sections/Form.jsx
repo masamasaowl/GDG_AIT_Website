@@ -79,13 +79,21 @@ const Form = () => {
 
         setIsSubmitting(true)
         try {
+
+            // fetch localhost from src/api/axios.js
+
             const response = await api.post("/api/form", formData);
+
             if (response.status === 201) {
             alert("Form submitted successfully!");
+
+            // return back to homepage
             navigate("/");
+
             } else {
             alert("Unexpected response from server");
             }
+            
         } catch (error) {
             console.error(error);
             alert(error.response?.data?.error || "Failed to submit form");

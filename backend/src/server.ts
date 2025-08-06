@@ -1,6 +1,6 @@
 // Entry point from port
+import app from "./app";
 
-import app from "./app.js";
 
 let port = 8080;
 app.listen(port, () => {
