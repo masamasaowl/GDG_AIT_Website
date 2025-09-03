@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_TO_BACKEND_API_URL,
+  baseURL: "https://backend-f3yj.onrender.com",
   headers: {
     "Content-Type": "application/json",
   },
